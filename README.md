@@ -139,11 +139,11 @@ http://localhost:5173
 
 ## Screenshots
 
-Add screenshots of:
-- Registration and login page.
-- BankGuard dashboard.
-- Successful transfers.
-- Suspicious transaction alert.
+### BankGuard Dashboard
+![BankGuard Dashboard](screenshots/bankguard-dashboard.png)
+
+### Fraud Detection Alert
+![Fraud Detection Alert](screenshots/fraud-detection-alert.png)
 
 ## Security Notes
 
