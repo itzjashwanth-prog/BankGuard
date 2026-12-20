@@ -54,6 +54,19 @@ BankGuard/
 └── README.md
 ```
 
+## Application Architecture
+
+BankGuard follows a client-server architecture.
+
+1. React frontend provides the user interface for registration, login, transfers, and transaction history.
+2. Express.js REST APIs receive frontend requests.
+3. JWT middleware authenticates protected requests.
+4. Controllers handle authentication and transaction operations.
+5. Mongoose models interact with MongoDB Atlas.
+6. The transaction controller applies the repeated-transfer detection rule and records suspicious transactions.
+
+Frontend → Express API → Authentication Middleware → Controllers → Mongoose → MongoDB Atlas
+
 ## Fraud Detection Logic
 
 BankGuard monitors successful transactions made by the same sender to the same recipient.
@@ -87,7 +100,7 @@ Protected endpoints require a JWT bearer token.
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/itzjashwanth-prog/BankGuard.gitOSITORY_URL
 cd BankGuard
 ```
 
@@ -151,6 +164,18 @@ http://localhost:5173
 - JWT authentication protects transaction endpoints.
 - Environment variables are used for database credentials and secrets.
 - This is a simulated banking application. No real financial transactions are processed.
+
+## AI Development Experience – Code0
+
+Code0 was explored as an AI-assisted development tool during the BankGuard project.
+
+### Completed Code0 Activity
+
+- Backend Code Review: Used Code0 to review the authentication flow, JWT implementation, bcrypt password hashing, transaction handling, and fraud-detection logic. The activity focused on identifying potential issues and reviewing the existing implementation without modifying the code.
+
+### Additional Activities
+
+Further Code0 development activities were not completed during this assessment period.
 
 ## Future Enhancements
 
